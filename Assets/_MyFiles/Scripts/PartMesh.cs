@@ -2,6 +2,8 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.ProBuilder;
+using Random = System.Random;
 
 public class MeshDestroy : MonoBehaviour
 {
@@ -30,6 +32,7 @@ public class MeshDestroy : MonoBehaviour
 
     private void DestroyMesh()
     {
+        
         var originalMesh = GetComponent<MeshFilter>().mesh;
         originalMesh.RecalculateBounds();
         var parts = new List<PartMesh>();
@@ -232,7 +235,10 @@ public class MeshDestroy : MonoBehaviour
         public void AddTriangle(int submesh, Vector3 vert1, Vector3 vert2, Vector3 vert3, Vector3 normal1, Vector3 normal2, Vector3 normal3, Vector2 uv1, Vector2 uv2, Vector2 uv3)
         {
             if (_Triangles.Count - 1 < submesh)
+            {
                 _Triangles.Add(new List<int>());
+
+            }
 
             _Triangles[submesh].Add(_Verticies.Count);
             _Verticies.Add(vert1);
@@ -261,8 +267,10 @@ public class MeshDestroy : MonoBehaviour
             Normals = _Normals.ToArray();
             UV = _UVs.ToArray();
             Triangles = new int[_Triangles.Count][];
-            for (var i = 0; i < _Triangles.Count; i++)
+            for (int i = 0; i < _Triangles.Count; i++)
+            {
                 Triangles[i] = _Triangles[i].ToArray();
+            }
         }
 
         public void MakeGameobject(MeshDestroy original)
@@ -278,8 +286,12 @@ public class MeshDestroy : MonoBehaviour
             mesh.vertices = Vertices;
             mesh.normals = Normals;
             mesh.uv = UV;
-            for (var i = 0; i < Triangles.Length; i++)
+            for (int i = 0; i < Triangles.Length; i++)
+            {
+                Debug.Log(i);
                 mesh.SetTriangles(Triangles[i], i, true);
+            }
+            Debug.Log($"Length: {Triangles.Length}");
             Bounds = mesh.bounds;
 
             var renderer = GameObject.AddComponent<MeshRenderer>();
@@ -295,7 +307,7 @@ public class MeshDestroy : MonoBehaviour
             var meshDestroy = GameObject.AddComponent<MeshDestroy>();
             meshDestroy.CutCascades = original.CutCascades;
             meshDestroy.ExplodeForce = original.ExplodeForce;
-
+            
         }
 
     }
