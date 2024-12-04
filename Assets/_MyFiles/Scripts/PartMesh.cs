@@ -24,13 +24,10 @@ public class MeshDestroy : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetMouseButtonDown(0))
-        {
-            DestroyMesh();
-        }
+        
     }
 
-    private void DestroyMesh()
+    public void DestroyMesh()
     {
         
         var originalMesh = GetComponent<MeshFilter>().mesh;
@@ -304,9 +301,9 @@ public class MeshDestroy : MonoBehaviour
             collider.convex = true;
 
             var rigidbody = GameObject.AddComponent<Rigidbody>();
-            var meshDestroy = GameObject.AddComponent<MeshDestroy>();
-            meshDestroy.CutCascades = original.CutCascades;
-            meshDestroy.ExplodeForce = original.ExplodeForce;
+            //var meshDestroy = GameObject.AddComponent<MeshDestroy>();
+            //meshDestroy.CutCascades = original.CutCascades;
+            //meshDestroy.ExplodeForce = original.ExplodeForce;
             
         }
 

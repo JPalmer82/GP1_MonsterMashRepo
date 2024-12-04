@@ -13,6 +13,10 @@ public class PlayerMovement : MonoBehaviour
     public float airMultiplier;
     bool readyToJump;
 
+    [Header("Attackn Settings")]
+    [SerializeField] private Transform mLightAttackPos;
+    [SerializeField] private float mLightAttackRange = 1.0f;
+
     [Header("Ground Check")]
     public float playerHeight;
     public LayerMask whatIsGround;
@@ -54,11 +58,36 @@ public class PlayerMovement : MonoBehaviour
         {
             rb.linearDamping = 0;
         }
+
+        if (Input.GetMouseButtonDown(0))
+        {
+            //LightAttackStarted(); WHat we will use later
+            LightAttackProcessed();
+        }
     }
 
     private void FixedUpdate()
     {
         MovePlayer();
+    }
+
+    private void LightAttackStarted()
+    {
+        //Play Animation
+        //Animation will run a function
+    }
+
+    public void LightAttackProcessed()
+    {
+        Collider[] colliders = Physics.OverlapSphere(mLightAttackPos.position, mLightAttackRange);
+
+        foreach (Collider collider in colliders)
+        {
+            if (collider.TryGetComponent<Building>(out var building))
+            {
+                building.HitBuilding(20.0f);
+            }
+        }
     }
 
     private void MyInput()
@@ -120,5 +149,11 @@ public class PlayerMovement : MonoBehaviour
     private void ResetJump()
     {
         readyToJump = true;
+    }
+
+    private void OnDrawGizmos()
+    {
+        Gizmos.color = Color.yellow;
+        Gizmos.DrawWireSphere(mLightAttackPos.position, mLightAttackRange);
     }
 }

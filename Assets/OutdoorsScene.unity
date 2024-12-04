@@ -4604,6 +4604,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1597184742}
+  - {fileID: 1724692019}
   m_Father: {fileID: 1479559583}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!136 &1140936208
@@ -6605,6 +6606,7 @@ GameObject:
   - component: {fileID: 1457798361}
   - component: {fileID: 1457798360}
   - component: {fileID: 1457798359}
+  - component: {fileID: 1457798362}
   - component: {fileID: 1457798358}
   m_Layer: 0
   m_Name: Building02 (1)
@@ -6622,7 +6624,7 @@ Transform:
   m_GameObject: {fileID: 1457798356}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 30.5, y: 504.42828, z: -756.3517}
+  m_LocalPosition: {x: 25.9, y: 504.42828, z: -850.9}
   m_LocalScale: {x: 13.297284, y: 27.516298, z: 10.525}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6716,6 +6718,20 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1457798356}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1457798362
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1457798356}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8bb44b0e8801da43b087bbabba0e792, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  mMaxHealth: 50
+  mCurrentHealth: 0
 --- !u!1001 &1465224047
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7065,6 +7081,8 @@ MonoBehaviour:
   jumpForce: 25
   jumpCooldown: 0.25
   airMultiplier: 0.4
+  mLightAttackPos: {fileID: 1724692019}
+  mLightAttackRange: 2.5
   playerHeight: 22
   whatIsGround:
     serializedVersion: 2
@@ -8226,6 +8244,37 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
   m_PrefabInstance: {fileID: 1717098032}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1724692018
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1724692019}
+  m_Layer: 0
+  m_Name: TEMP_LightAttackPos
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1724692019
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1724692018}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0.9720001}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1140936207}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1727337104
 PrefabInstance:
   m_ObjectHideFlags: 0
