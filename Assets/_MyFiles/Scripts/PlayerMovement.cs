@@ -13,6 +13,8 @@ public class PlayerMovement : MonoBehaviour
     public float airMultiplier;
     bool readyToJump;
 
+    public Animator mAnimator;
+
     [Header("Attackn Settings")]
     [SerializeField] private Transform mLightAttackPos;
     [SerializeField] private float mLightAttackRange = 1.0f;
@@ -45,9 +47,10 @@ public class PlayerMovement : MonoBehaviour
     {
         //ground check
         grounded = Physics.Raycast(transform.position, Vector3.down, playerHeight * 0.5f + 0.2f, whatIsGround);
-        
+
         MyInput();
         SpeedControl();
+
 
         //drag
         if (grounded)
@@ -111,11 +114,14 @@ public class PlayerMovement : MonoBehaviour
         //calculate movement direction
         moveDirection = orientation.forward * verticalInput + orientation.right * horizontalInput;
 
+        mAnimator.SetFloat("Speed", moveSpeed);
+
         //on ground
         if (grounded)
         {
             rb.AddForce(moveDirection.normalized * moveSpeed * 10f, ForceMode.Force);
         }
+
 
         //in air
         if (!grounded)
