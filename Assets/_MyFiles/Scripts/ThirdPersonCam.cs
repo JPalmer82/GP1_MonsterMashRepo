@@ -9,6 +9,8 @@ public class ThirdPersonCam : MonoBehaviour
     public Transform playerObj;
     public Rigidbody rb;
 
+    public Animator animator;
+
     public float rotationSpeed;
 
 
@@ -28,6 +30,8 @@ public class ThirdPersonCam : MonoBehaviour
         float horizontalInput = Input.GetAxis("Horizontal");
         float verticalInput = Input.GetAxis("Vertical");
         Vector3 inputDir = orientation.forward * verticalInput + orientation.right * horizontalInput;
+
+        animator.SetFloat("Speed", horizontalInput * verticalInput + (horizontalInput + verticalInput));
 
         if (inputDir != Vector3.zero)
         {

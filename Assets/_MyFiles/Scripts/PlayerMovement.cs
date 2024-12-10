@@ -4,7 +4,7 @@ using UnityEngine.Rendering;
 public class PlayerMovement : MonoBehaviour
 {
     [Header("Movement")]
-    public float moveSpeed;
+    public float moveSpeed = 0.0f;
 
     public float groundDrag;
 
@@ -13,11 +13,11 @@ public class PlayerMovement : MonoBehaviour
     public float airMultiplier;
     bool readyToJump;
 
-    public Animator mAnimator;
-
-    [Header("Attackn Settings")]
+    [Header("Attack Settings")]
+    [SerializeField] Animator mAnimator;
     [SerializeField] private Transform mLightAttackPos;
     [SerializeField] private float mLightAttackRange = 1.0f;
+    [SerializeField] private bool canAttack;
 
     [Header("Ground Check")]
     public float playerHeight;
@@ -39,8 +39,10 @@ public class PlayerMovement : MonoBehaviour
     private void Start()
     {
         rb = GetComponent<Rigidbody>();
+        mAnimator = GetComponent<Animator>();
         rb.freezeRotation = true;
         readyToJump = true;
+        canAttack = true;
     }
 
     private void Update()
@@ -62,10 +64,9 @@ public class PlayerMovement : MonoBehaviour
             rb.linearDamping = 0;
         }
 
-        if (Input.GetMouseButtonDown(0))
+        if (Input.GetMouseButtonDown(0) && canAttack == true)
         {
-            //LightAttackStarted(); WHat we will use later
-            LightAttackProcessed();
+            LightAttackStarted();
         }
     }
 
@@ -77,11 +78,14 @@ public class PlayerMovement : MonoBehaviour
     private void LightAttackStarted()
     {
         //Play Animation
+        mAnimator.SetTrigger("Attack");
         //Animation will run a function
+        LightAttackProcessed();
     }
 
     public void LightAttackProcessed()
     {
+        canAttack = false;
         Collider[] colliders = Physics.OverlapSphere(mLightAttackPos.position, mLightAttackRange);
 
         foreach (Collider collider in colliders)
@@ -91,6 +95,13 @@ public class PlayerMovement : MonoBehaviour
                 building.HitBuilding(20.0f);
             }
         }
+
+        LightAttackReset();
+    }
+
+    public void LightAttackReset()
+    {
+        canAttack = true;
     }
 
     private void MyInput()
@@ -107,14 +118,14 @@ public class PlayerMovement : MonoBehaviour
 
             Invoke(nameof(ResetJump), jumpCooldown);
         }
+
     }
 
     private void MovePlayer()
     {
         //calculate movement direction
-        moveDirection = orientation.forward * verticalInput + orientation.right * horizontalInput;
 
-        mAnimator.SetFloat("Speed", moveSpeed);
+        moveDirection = orientation.forward * verticalInput + orientation.right * horizontalInput;
 
         //on ground
         if (grounded)
@@ -127,6 +138,8 @@ public class PlayerMovement : MonoBehaviour
         if (!grounded)
         {
             rb.AddForce(moveDirection.normalized * moveSpeed * 10f * airMultiplier, ForceMode.Force);
+
+            rb.AddForce(Physics.gravity * 4, ForceMode.Force);
         }
     }
 

@@ -2257,6 +2257,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
   m_PrefabInstance: {fileID: 478180827}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &520516692 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4045419846501072550, guid: 2fcb218bae311564bb0644962a1b1d0d, type: 3}
+  m_PrefabInstance: {fileID: 954852294}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &526732264
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4116,7 +4121,10 @@ PrefabInstance:
     m_RemovedComponents:
     - {fileID: 5866666021909216657, guid: 2fcb218bae311564bb0644962a1b1d0d, type: 3}
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 4045419846501072550, guid: 2fcb218bae311564bb0644962a1b1d0d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1724692019}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2fcb218bae311564bb0644962a1b1d0d, type: 3}
 --- !u!1 &1001298097
@@ -4152,8 +4160,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2ee536356d4d24c43b73e16f631f5ca1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  CutCascades: 10
-  ExplodeForce: 100
+  CutCascades: 11
+  ExplodeForce: 1000
 --- !u!65 &1001298099
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4595,7 +4603,6 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1724692019}
   - {fileID: 1081846603}
   m_Father: {fileID: 1479559583}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -6635,7 +6642,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   CutCascades: 10
-  ExplodeForce: 100
+  ExplodeForce: 1000
 --- !u!65 &1457798359
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -7076,7 +7083,8 @@ MonoBehaviour:
   airMultiplier: 0.4
   mAnimator: {fileID: 1479559585}
   mLightAttackPos: {fileID: 1724692019}
-  mLightAttackRange: 2.5
+  mLightAttackRange: 8
+  canAttack: 0
   playerHeight: 22
   whatIsGround:
     serializedVersion: 2
@@ -8225,12 +8233,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1724692018}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 1.181}
+  m_LocalRotation: {x: -0.18174832, y: -0.10814498, z: 0.77586854, w: -0.5943907}
+  m_LocalPosition: {x: -0.21543625, y: 0.06507273, z: 0.023430832}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1140936207}
+  m_Father: {fileID: 520516692}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1727337104
 PrefabInstance:
@@ -8534,8 +8542,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2ee536356d4d24c43b73e16f631f5ca1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  CutCascades: 10
-  ExplodeForce: 100
+  CutCascades: 11
+  ExplodeForce: 1000
 --- !u!114 &1757137765
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8598,8 +8606,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2ee536356d4d24c43b73e16f631f5ca1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  CutCascades: 10
-  ExplodeForce: 100
+  CutCascades: 11
+  ExplodeForce: 1000
 --- !u!65 &1773404080
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -9078,6 +9086,7 @@ MonoBehaviour:
   player: {fileID: 1479559583}
   playerObj: {fileID: 1140936207}
   rb: {fileID: 1479559582}
+  animator: {fileID: 1479559585}
   rotationSpeed: 7
 --- !u!1001 &1825370995
 PrefabInstance:
