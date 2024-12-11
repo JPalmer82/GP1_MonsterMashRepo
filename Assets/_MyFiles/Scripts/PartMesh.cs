@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.ProBuilder;
 using Random = System.Random;
@@ -24,7 +25,7 @@ public class MeshDestroy : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+
     }
 
     public void DestroyMesh()
@@ -74,6 +75,7 @@ public class MeshDestroy : MonoBehaviour
         }
 
         Destroy(gameObject);
+
     }
 
     private PartMesh GenerateMesh(PartMesh original, Plane plane, bool left)
@@ -183,6 +185,7 @@ public class MeshDestroy : MonoBehaviour
 
         partMesh.FillArrays();
 
+
         return partMesh;
     }
 
@@ -276,6 +279,7 @@ public class MeshDestroy : MonoBehaviour
             GameObject.transform.position = original.transform.position;
             GameObject.transform.rotation = original.transform.rotation;
             GameObject.transform.localScale = original.transform.localScale;
+            GameObject.tag = "Extras";
 
             var mesh = new Mesh();
             mesh.name = original.GetComponent<MeshFilter>().mesh.name;
@@ -304,8 +308,7 @@ public class MeshDestroy : MonoBehaviour
             //var meshDestroy = GameObject.AddComponent<MeshDestroy>();
             //meshDestroy.CutCascades = original.CutCascades;
             //meshDestroy.ExplodeForce = original.ExplodeForce;
-            
-        }
 
+        }
     }
 }
