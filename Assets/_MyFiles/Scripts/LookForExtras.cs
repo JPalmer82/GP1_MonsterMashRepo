@@ -14,7 +14,7 @@ public class LookForExtras : MonoBehaviour
     {
         GameObject[] ExtrasToDestory = GameObject.FindGameObjectsWithTag("Extras");
 
-        yield return new WaitForSeconds(10);
+        yield return new WaitForSeconds(6);
 
         foreach (GameObject obj in ExtrasToDestory)
         {
@@ -22,7 +22,7 @@ public class LookForExtras : MonoBehaviour
             Destroy(obj);
         }
 
-        yield return new WaitForSeconds(10);
+        yield return new WaitForSeconds(6);
     }
 }
 
