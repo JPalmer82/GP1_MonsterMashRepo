@@ -31,7 +31,7 @@ public class ThirdPersonCam : MonoBehaviour
         float verticalInput = Input.GetAxis("Vertical");
         Vector3 inputDir = orientation.forward * verticalInput + orientation.right * horizontalInput;
 
-        animator.SetFloat("Speed", horizontalInput * verticalInput + (horizontalInput + verticalInput));
+        animator.SetFloat("Speed", (horizontalInput * verticalInput) + (horizontalInput + verticalInput));
 
         if (inputDir != Vector3.zero)
         {

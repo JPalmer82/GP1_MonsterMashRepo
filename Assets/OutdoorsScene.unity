@@ -270,6 +270,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (18)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 123.65878
@@ -359,6 +363,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (25)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -463,11 +471,11 @@ Transform:
   m_GameObject: {fileID: 60322558}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 137.64175, y: 708.6344, z: -1034.633}
+  m_LocalPosition: {x: 101.17954, y: 219.93439, z: -207.59137}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1921586906}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &67714008
 PrefabInstance:
@@ -480,6 +488,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (59)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -570,6 +582,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (48)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -729,6 +745,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (61)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 232.29927
@@ -819,6 +839,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (43)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 104.98137
@@ -908,6 +932,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (17)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -1273,6 +1301,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (52)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 232.29927
@@ -1362,6 +1394,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (55)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -1485,6 +1521,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -2000,6 +2040,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (49)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 104.98137
@@ -2436,6 +2480,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mMaxHealth: 50
   mCurrentHealth: 0
+  FirePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
 --- !u!114 &189562450
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2800,6 +2845,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mMaxHealth: 50
   mCurrentHealth: 0
+  FirePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
 --- !u!65 &241717147
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -3022,6 +3068,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (63)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 232.29927
@@ -3150,6 +3200,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mMaxHealth: 50
   mCurrentHealth: 0
+  FirePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
 --- !u!114 &309670922
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3250,6 +3301,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (39)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 104.98137
@@ -3339,6 +3394,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (44)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -3468,6 +3527,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mMaxHealth: 100
   mCurrentHealth: 0
+  FirePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
 --- !u!114 &373087896
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3567,6 +3627,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (62)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -3696,6 +3760,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mMaxHealth: 50
   mCurrentHealth: 0
+  FirePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
 --- !u!114 &386287604
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3795,6 +3860,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (58)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -4043,6 +4112,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (57)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 104.98137
@@ -4133,6 +4206,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 123.65878
@@ -4222,6 +4299,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -4369,6 +4450,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (79)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 123.65878
@@ -4458,6 +4543,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (13)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -4549,6 +4638,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (85)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 123.65878
@@ -4638,6 +4731,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (35)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -4747,7 +4844,7 @@ AudioSource:
   m_audioClip: {fileID: 8300000, guid: 0b3bbc8e073bc04429fe0c92247c9560, type: 3}
   m_Resource: {fileID: 8300000, guid: 0b3bbc8e073bc04429fe0c92247c9560, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.2
+  m_Volume: 0.1
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -4858,6 +4955,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (20)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 123.65878
@@ -4948,6 +5049,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (81)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 123.65878
@@ -5037,6 +5142,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (16)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -5180,6 +5289,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mMaxHealth: 50
   mCurrentHealth: 0
+  FirePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
 --- !u!65 &635905597
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -5402,6 +5512,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (21)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 123.65878
@@ -5544,6 +5658,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mMaxHealth: 50
   mCurrentHealth: 0
+  FirePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
 --- !u!65 &742177756
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -5629,6 +5744,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (47)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -5720,6 +5839,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 123.65878
@@ -5809,6 +5932,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (45)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -5900,6 +6027,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (60)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 104.98137
@@ -5989,6 +6120,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (74)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -6080,6 +6215,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (36)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 104.98137
@@ -6170,6 +6309,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (37)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 104.98137
@@ -6259,6 +6402,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (71)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -6388,6 +6535,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mMaxHealth: 100
   mCurrentHealth: 0
+  FirePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
 --- !u!114 &849111950
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6488,6 +6636,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (41)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 104.98137
@@ -6577,6 +6729,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (28)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -6668,6 +6824,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (10)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 123.65878
@@ -6757,6 +6917,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (15)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -7147,6 +7311,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mMaxHealth: 50
   mCurrentHealth: 0
+  FirePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
 --- !u!1 &1025838966
 GameObject:
   m_ObjectHideFlags: 0
@@ -7309,6 +7474,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (87)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 123.65879
@@ -7398,6 +7567,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (72)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -7631,6 +7804,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (9)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -7966,6 +8143,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (82)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 123.65878
@@ -8194,6 +8375,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 123.65878
@@ -8283,6 +8468,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (56)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -8374,6 +8563,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (83)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 123.65878
@@ -8463,6 +8656,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (75)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -8592,6 +8789,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mMaxHealth: 100
   mCurrentHealth: 0
+  FirePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
 --- !u!114 &1189652692
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8692,6 +8890,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (66)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 123.65878
@@ -8781,6 +8983,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -9070,6 +9276,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (65)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 123.65878
@@ -9191,6 +9401,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (38)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 104.98137
@@ -9280,6 +9494,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (42)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -9371,6 +9589,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (54)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 104.98137
@@ -9460,6 +9682,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (69)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -9581,6 +9807,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (26)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -9734,6 +9964,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (67)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 123.65878
@@ -9823,6 +10057,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (29)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -9914,6 +10152,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (31)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 104.98137
@@ -10004,6 +10246,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (33)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 104.98137
@@ -10093,6 +10339,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (24)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -10222,6 +10472,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mMaxHealth: 100
   mCurrentHealth: 0
+  FirePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
 --- !u!114 &1411984515
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10479,6 +10730,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mMaxHealth: 50
   mCurrentHealth: 0
+  FirePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
 --- !u!1 &1458797220
 GameObject:
   m_ObjectHideFlags: 0
@@ -10629,6 +10881,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (68)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 123.65878
@@ -10719,6 +10975,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (19)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 123.65878
@@ -10808,6 +11068,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (88)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -11011,6 +11275,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (40)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 396.24658
@@ -11101,6 +11369,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (23)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 123.65878
@@ -11190,6 +11462,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -11319,6 +11595,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mMaxHealth: 100
   mCurrentHealth: 0
+  FirePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
 --- !u!114 &1530450339
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11418,6 +11695,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -11642,6 +11923,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (84)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 123.65879
@@ -11731,6 +12016,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (78)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -11860,6 +12149,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mMaxHealth: 50
   mCurrentHealth: 0
+  FirePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
 --- !u!114 &1588448437
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11998,6 +12288,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mMaxHealth: 100
   mCurrentHealth: 0
+  FirePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
 --- !u!114 &1597994861
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12164,6 +12455,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (70)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -12491,6 +12786,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (80)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -12883,6 +13182,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (46)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 396.24658
@@ -13004,6 +13307,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (12)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 123.65878
@@ -13093,6 +13400,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (64)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -13310,6 +13621,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mMaxHealth: 100
   mCurrentHealth: 0
+  FirePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
 --- !u!1 &1762788086
 GameObject:
   m_ObjectHideFlags: 0
@@ -13524,6 +13836,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mMaxHealth: 100
   mCurrentHealth: 0
+  FirePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
 --- !u!1 &1785250556
 GameObject:
   m_ObjectHideFlags: 0
@@ -13867,6 +14180,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mMaxHealth: 50
   mCurrentHealth: 0
+  FirePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
 --- !u!65 &1823285655
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -14252,6 +14566,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (30)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 104.98137
@@ -14373,6 +14691,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (51)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 104.98137
@@ -14462,6 +14784,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (50)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -14591,6 +14917,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mMaxHealth: 100
   mCurrentHealth: 0
+  FirePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
 --- !u!114 &1866987622
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14691,6 +15018,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 123.65878
@@ -14780,6 +15111,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (22)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -14871,6 +15206,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (77)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 123.65878
@@ -14960,6 +15299,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (14)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -15184,6 +15527,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (34)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 104.98137
@@ -15295,7 +15642,6 @@ Transform:
   - {fileID: 495254206}
   - {fileID: 143388289}
   - {fileID: 175676094}
-  - {fileID: 60322559}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1931341873
@@ -15309,6 +15655,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (27)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -15399,6 +15749,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (76)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -15538,6 +15892,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (11)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -15879,6 +16237,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mMaxHealth: 100
   mCurrentHealth: 0
+  FirePrefab: {fileID: 8829451551789304542, guid: 8206b722d11501a449d6a278cca2adfa, type: 3}
 --- !u!114 &2057539075
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16087,6 +16446,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (53)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 104.98137
@@ -16285,6 +16648,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sidewalk_01 (32)
       objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
       value: 232.29927
@@ -16374,6 +16741,10 @@ PrefabInstance:
     - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_Name
       value: Sidewalk_01 (73)
+      objectReference: {fileID: 0}
+    - target: {fileID: 100000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 400000, guid: faa08b53d7deee946bf1beec5724cbca, type: 3}
       propertyPath: m_LocalScale.x
@@ -16470,6 +16841,7 @@ SceneRoots:
   - {fileID: 1195630640}
   - {fileID: 1311787071}
   - {fileID: 1921586906}
+  - {fileID: 60322559}
   - {fileID: 1606351964}
   - {fileID: 1669881658}
   - {fileID: 1412169302}
