@@ -103,7 +103,7 @@
                 {
                     "name": "",
                     "id": "fd67983a-9a45-44ef-b778-3a7c9542eb6e",
-                    "path": "<Gamepad>/leftTrigger",
+                    "path": "<Gamepad>/rightTrigger",
                     "interactions": "",
                     "processors": "",
                     "groups": "",

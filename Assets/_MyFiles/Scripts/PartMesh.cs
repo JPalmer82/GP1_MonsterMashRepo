@@ -302,8 +302,8 @@ public class MeshDestroy : MonoBehaviour
             var filter = GameObject.AddComponent<MeshFilter>();
             filter.mesh = mesh;
 
-            var collider = GameObject.AddComponent<MeshCollider>();
-            collider.convex = true;
+            //var collider = GameObject.AddComponent<MeshCollider>();
+            //collider.convex = true;
 
             var rigidbody = GameObject.AddComponent<Rigidbody>();
             //var meshDestroy = GameObject.AddComponent<MeshDestroy>();
