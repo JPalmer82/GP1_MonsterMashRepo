@@ -877,8 +877,8 @@ PlayerSettings:
   editorAssembliesCompatibilityLevel: 1
   m_RenderingPath: 1
   m_MobileRenderingPath: 1
-  metroPackageName: GPI_MonsterMash
-  metroPackageVersion: 
+  metroPackageName: GPIMonsterMash
+  metroPackageVersion: 1.0.0.0
   metroCertificatePath: 
   metroCertificatePassword: 
   metroCertificateSubject: 
@@ -886,7 +886,7 @@ PlayerSettings:
   metroCertificateNotAfter: 0000000000000000
   metroApplicationDescription: GPI_MonsterMash
   wsaImages: {}
-  metroTileShortName: 
+  metroTileShortName: GPI_MonsterMash
   metroTileShowName: 0
   metroMediumTileShowName: 0
   metroLargeTileShowName: 0
